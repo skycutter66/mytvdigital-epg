@@ -4,10 +4,6 @@
   <channel id="mytvdigital.live.events">
     <display-name>MyTVDigital Live Events</display-name>
   </channel>
-  <programme start="20261220000000 +0000" stop="20261221000000 +0000" channel="mytvdigital.live.events">
-    <title lang="en">Welcome to MyTVDigital Live Events 24/7</title>
-    <desc lang="en">Welcome to MyTVDigital Live Events 24/7.</desc>
-  </programme>
   <programme start="20261221000000 +0000" stop="20261222000000 +0000" channel="mytvdigital.live.events">
     <title lang="en">Welcome to MyTVDigital Live Events 24/7</title>
     <desc lang="en">Welcome to MyTVDigital Live Events 24/7.</desc>
@@ -33,6 +29,10 @@
     <desc lang="en">Welcome to MyTVDigital Live Events 24/7.</desc>
   </programme>
   <programme start="20261227000000 +0000" stop="20261228000000 +0000" channel="mytvdigital.live.events">
+    <title lang="en">Welcome to MyTVDigital Live Events 24/7</title>
+    <desc lang="en">Welcome to MyTVDigital Live Events 24/7.</desc>
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261229000000 +0000" channel="mytvdigital.live.events">
     <title lang="en">Welcome to MyTVDigital Live Events 24/7</title>
     <desc lang="en">Welcome to MyTVDigital Live Events 24/7.</desc>
   </programme>
